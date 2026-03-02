@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/favicon-32x32.png"
+    />
+    <link rel="stylesheet" href="./assets/css/style.css" />
+    <title>Frontend Mentor | Space Tourism — Titan</title>
+    <meta
+      name="description"
+      content="Pick your destination: Moon, Mars, Europa, or Titan."
+    />
+  </head>
+  <body
+    class="bg-destination-mobile md:bg-destination-tablet lg:bg-destination-desktop min-h-screen flex flex-col"
+  >
+    <!-- HEADER -->
+    <header class="primary-header mt-6 md:mt-0 lg:mt-10">
+      <a href="index.html" class="logo-link">
+        <img
+          src="./assets/shared/logo.svg"
+          alt="Space Tourism"
+          width="48"
+          height="48"
+        />
+      </a>
+      <div class="header-rule"></div>
+
+      <button
+        class="mobile-toggle"
+        id="open-nav"
+        aria-expanded="false"
+        aria-controls="mobile-drawer"
+      >
+        <i data-lucide="menu" class="w-8 h-8 text-accent"></i>
+      </button>
+
+      <nav>
+        <ul class="primary-nav" role="list">
+          <li>
+            <a href="index.html"><span>00</span> Home</a>
+          </li>
+          <li>
+            <a href="destination-moon.html" class="active" aria-current="page"
+              ><span>01</span> Destination</a
+            >
+          </li>
+          <li>
+            <a href="crew-commander.html"><span>02</span> Crew</a>
+          </li>
+          <li>
+            <a href="technology-vehicle.html"><span>03</span> Technology</a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <div class="mobile-drawer" id="mobile-drawer">
+      <button class="mobile-drawer-close" id="close-nav">
+        <i data-lucide="x" class="w-10 h-10 text-accent"></i>
+      </button>
+      <a href="index.html"><span>00</span> Home</a>
+      <a href="destination-moon.html" class="active"
+        ><span>01</span> Destination</a
+      >
+      <a href="crew-commander.html"><span>02</span> Crew</a>
+      <a href="technology-vehicle.html"><span>03</span> Technology</a>
+    </div>
+
+    <!-- MAIN -->
+    <main class="dest-main">
+      <p class="section-title dest-title">
+        <span class="n">01</span> Pick your destination
+      </p>
+
+      <div class="dest-content">
+        <img
+          src="./assets/destination/image-titan.png"
+          alt="Titan"
+          class="planet-img"
+        />
+
+        <div class="dest-info">
+          <ul class="dest-tabs-container" role="tablist">
+            <li>
+              <a href="destination-moon.html" class="tab" role="tab">Moon</a>
+            </li>
+            <li>
+              <a href="destination-mars.html" class="tab" role="tab">Mars</a>
+            </li>
+            <li>
+              <a href="destination-europa.html" class="tab" role="tab"
+                >Europa</a
+              >
+            </li>
+            <li>
+              <a
+                href="destination-titan.html"
+                class="tab active"
+                role="tab"
+                aria-selected="true"
+                >Titan</a
+              >
+            </li>
+          </ul>
+
+          <h1 class="dest-name">Titan</h1>
+          <p class="dest-desc">
+            The only moon known to have a dense atmosphere other than Earth,
+            Titan is a home away from home (just a few hundred degrees colder!).
+            As a bonus, you get striking views of the Rings of Saturn.
+          </p>
+
+          <div class="stat-row">
+            <div class="stat-item">
+              <p class="stat-label">Avg. distance</p>
+              <p class="stat-value">1.6 bil. km</p>
+            </div>
+            <div class="stat-item">
+              <p class="stat-label">Est. travel time</p>
+              <p class="stat-value">7 years</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+      lucide.createIcons();
+      (function () {
+        const open = document.getElementById("open-nav");
+        const close = document.getElementById("close-nav");
+        const drawer = document.getElementById("mobile-drawer");
+        open.addEventListener("click", () => {
+          drawer.classList.add("open");
+          open.setAttribute("aria-expanded", "true");
+        });
+        close.addEventListener("click", () => {
+          drawer.classList.remove("open");
+          open.setAttribute("aria-expanded", "false");
+        });
+      })();
+    </script>
+  </body>
+</html>

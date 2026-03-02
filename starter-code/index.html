@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/favicon-32x32.png"
+    />
+    <link rel="stylesheet" href="./assets/css/style.css" />
+    <title>Frontend Mentor | Space Tourism — Home</title>
+    <meta
+      name="description"
+      content="Space Tourism — book your trip to the stars."
+    />
+  </head>
+  <body class="bg-home-mobile md:bg-home-tablet lg:bg-home-desktop">
+    <!-- HEADER -->
+    <header class="primary-header mt-6 md:mt-0 lg:mt-10">
+      <a href="index.html" class="logo-link">
+        <img
+          src="./assets/shared/logo.svg"
+          alt="Space Tourism"
+          width="48"
+          height="48"
+        />
+      </a>
+      <div class="header-rule"></div>
+
+      <!-- Mobile toggle -->
+      <button
+        class="mobile-toggle"
+        id="open-nav"
+        aria-expanded="false"
+        aria-controls="mobile-drawer"
+      >
+        <i data-lucide="menu" class="w-8 h-8 text-accent"></i>
+      </button>
+
+      <!-- Desktop nav -->
+      <nav>
+        <ul class="primary-nav" role="list">
+          <li>
+            <a href="index.html" class="active" aria-current="page"
+              ><span>00</span> Home</a
+            >
+          </li>
+          <li>
+            <a href="destination-moon.html"><span>01</span> Destination</a>
+          </li>
+          <li>
+            <a href="crew-commander.html"><span>02</span> Crew</a>
+          </li>
+          <li>
+            <a href="technology-vehicle.html"><span>03</span> Technology</a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- Mobile drawer -->
+    <div class="mobile-drawer" id="mobile-drawer">
+      <button class="mobile-drawer-close" id="close-nav">
+        <i data-lucide="x" class="w-10 h-10 text-accent"></i>
+      </button>
+      <a href="index.html" class="active"><span>00</span> Home</a>
+      <a href="destination-moon.html"><span>01</span> Destination</a>
+      <a href="crew-commander.html"><span>02</span> Crew</a>
+      <a href="technology-vehicle.html"><span>03</span> Technology</a>
+    </div>
+
+    <main class="page-main">
+      <div class="hero-grid">
+        <!-- Text -->
+        <div class="hero-text">
+          <p class="hero-subtitle">So, you want to travel to</p>
+
+          <h1 class="hero-title">Space</h1>
+
+          <p class="body-text">
+            Let's face it; if you want to go to space, you might as well
+            genuinely go to outer space and not hover kind of on the edge of it.
+            Well sit back, and relax because we'll give you a truly out of this
+            world experience!
+          </p>
+        </div>
+
+        <!-- Explore button -->
+        <div class="flex items-center justify-center">
+          <a href="destination-moon.html" class="btn-explore">Explore</a>
+        </div>
+      </div>
+    </main>
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+      lucide.createIcons();
+
+      /** Toggle mobile nav drawer */
+      (function () {
+        const open = document.getElementById("open-nav");
+        const close = document.getElementById("close-nav");
+        const drawer = document.getElementById("mobile-drawer");
+        open.addEventListener("click", function () {
+          drawer.classList.add("open");
+          open.setAttribute("aria-expanded", "true");
+        });
+        close.addEventListener("click", function () {
+          drawer.classList.remove("open");
+          open.setAttribute("aria-expanded", "false");
+        });
+      })();
+    </script>
+  </body>
+</html>

@@ -1,0 +1,934 @@
+[
+  {
+    "id": "TC001",
+    "title": "Navigate from Home to Destination Moon via header navigation",
+    "description": "Verifies the user can use the global header navigation to open the Moon destination page from Home and see Moon content.",
+    "category": "Navigation",
+    "priority": "High",
+    "steps": [
+      {
+        "type": "action",
+        "description": "Navigate to /index.html"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify text \"Home\" is visible"
+      },
+      {
+        "type": "action",
+        "description": "Click on the \"Destination\" navigation link in the header"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify URL contains \"destination-moon.html\""
+      },
+      {
+        "type": "assertion",
+        "description": "Verify text \"Moon\" is visible"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify text \"Avg. distance\" is visible"
+      }
+    ]
+  },
+  {
+    "id": "TC002",
+    "title": "Navigate from Home to Technology Vehicle via header navigation",
+    "description": "Verifies the user can use the global header navigation to open the Technology Vehicle page from Home and see technology content.",
+    "category": "Navigation",
+    "priority": "High",
+    "steps": [
+      {
+        "type": "action",
+        "description": "Navigate to /index.html"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify text \"Home\" is visible"
+      },
+      {
+        "type": "action",
+        "description": "Click on the \"Technology\" navigation link in the header"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify URL contains \"technology-vehicle.html\""
+      },
+      {
+        "type": "assertion",
+        "description": "Verify text \"Technology\" is visible"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify text \"Launch vehicle\" is visible"
+      }
+    ]
+  },
+  {
+    "id": "TC003",
+    "title": "Navigate from Home to Crew Commander via header navigation",
+    "description": "Verifies the user can use the global header navigation to open the Crew Commander page from Home and see commander content.",
+    "category": "Navigation",
+    "priority": "High",
+    "steps": [
+      {
+        "type": "action",
+        "description": "Navigate to /index.html"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify text \"Home\" is visible"
+      },
+      {
+        "type": "action",
+        "description": "Click on the \"Crew\" navigation link in the header"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify URL contains \"crew-commander.html\""
+      },
+      {
+        "type": "assertion",
+        "description": "Verify text \"Commander\" is visible"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify text \"Douglas\" is visible"
+      }
+    ]
+  },
+  {
+    "id": "TC004",
+    "title": "Navigation persists across pages: Destination Moon to Technology Vehicle via header",
+    "description": "Verifies the global header navigation works after leaving Home by navigating from Destination Moon to Technology Vehicle.",
+    "category": "Navigation",
+    "priority": "Medium",
+    "steps": [
+      {
+        "type": "action",
+        "description": "Navigate to /destination-moon.html"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify text \"Moon\" is visible"
+      },
+      {
+        "type": "action",
+        "description": "Click on the \"Technology\" navigation link in the header"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify URL contains \"technology-vehicle.html\""
+      },
+      {
+        "type": "assertion",
+        "description": "Verify text \"Technology\" is visible"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify text \"Launch vehicle\" is visible"
+      }
+    ]
+  },
+  {
+    "id": "TC005",
+    "title": "Navigation persists across pages: Technology Vehicle to Crew Commander via header",
+    "description": "Verifies the global header navigation works after leaving Home by navigating from Technology Vehicle to Crew Commander.",
+    "category": "Navigation",
+    "priority": "Medium",
+    "steps": [
+      {
+        "type": "action",
+        "description": "Navigate to /technology-vehicle.html"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify text \"Launch vehicle\" is visible"
+      },
+      {
+        "type": "action",
+        "description": "Click on the \"Crew\" navigation link in the header"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify URL contains \"crew-commander.html\""
+      },
+      {
+        "type": "assertion",
+        "description": "Verify text \"Commander\" is visible"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify text \"Douglas\" is visible"
+      }
+    ]
+  },
+  {
+    "id": "TC006",
+    "title": "Destination navigation: ensure Moon page loads expected destination metadata",
+    "description": "Verifies that after navigating to the Moon destination page, the page shows key destination metadata sections expected for destinations.",
+    "category": "Navigation",
+    "priority": "Medium",
+    "steps": [
+      {
+        "type": "action",
+        "description": "Navigate to /index.html"
+      },
+      {
+        "type": "action",
+        "description": "Click on the \"Destination\" navigation link in the header"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify URL contains \"destination-moon.html\""
+      },
+      {
+        "type": "assertion",
+        "description": "Verify text \"Moon\" is visible"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify text \"Avg. distance\" is visible"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify text \"Est. travel time\" is visible"
+      }
+    ]
+  },
+  {
+    "id": "TC007",
+    "title": "Technology navigation: ensure Technology Vehicle page shows expected technology label",
+    "description": "Verifies that after navigating to the Technology Vehicle page, the page shows expected technology section labeling and the vehicle name.",
+    "category": "Navigation",
+    "priority": "Medium",
+    "steps": [
+      {
+        "type": "action",
+        "description": "Navigate to /index.html"
+      },
+      {
+        "type": "action",
+        "description": "Click on the \"Technology\" navigation link in the header"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify URL contains \"technology-vehicle.html\""
+      },
+      {
+        "type": "assertion",
+        "description": "Verify text \"Technology\" is visible"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify text \"The terminology\" is visible"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify text \"Launch vehicle\" is visible"
+      }
+    ]
+  },
+  {
+    "id": "TC008",
+    "title": "Switch from Moon to Mars via destination tab shows Mars content",
+    "description": "Verifies that clicking the Mars destination tab navigates to the Mars page and displays Mars details.",
+    "category": "View Destination",
+    "priority": "High",
+    "steps": [
+      {
+        "type": "action",
+        "description": "Navigate to /destination-moon.html"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify text \"Moon\" is visible"
+      },
+      {
+        "type": "action",
+        "description": "Click on the \"Mars\" destination tab"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify URL contains \"/destination-mars.html\""
+      },
+      {
+        "type": "assertion",
+        "description": "Verify text \"Mars\" is visible"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify element \"Destination description\" is visible"
+      }
+    ]
+  },
+  {
+    "id": "TC009",
+    "title": "Mars page shows travel details section",
+    "description": "Verifies that the Mars destination page shows travel details such as distance and travel time.",
+    "category": "View Destination",
+    "priority": "Medium",
+    "steps": [
+      {
+        "type": "action",
+        "description": "Navigate to /destination-mars.html"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify text \"Mars\" is visible"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify text \"AVG. DISTANCE\" is visible"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify element \"Average distance value\" is visible"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify text \"EST. TRAVEL TIME\" is visible"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify element \"Estimated travel time value\" is visible"
+      }
+    ]
+  },
+  {
+    "id": "TC010",
+    "title": "Switch from Moon to Europa via destination tab shows Europa content",
+    "description": "Verifies that clicking the Europa destination tab navigates to the Europa page and displays Europa details.",
+    "category": "View Destination",
+    "priority": "High",
+    "steps": [
+      {
+        "type": "action",
+        "description": "Navigate to /destination-moon.html"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify text \"Moon\" is visible"
+      },
+      {
+        "type": "action",
+        "description": "Click on the \"Europa\" destination tab"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify URL contains \"/destination-europa.html\""
+      },
+      {
+        "type": "assertion",
+        "description": "Verify text \"Europa\" is visible"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify element \"Destination description\" is visible"
+      }
+    ]
+  },
+  {
+    "id": "TC011",
+    "title": "Switch from Moon to Titan via destination tab shows Titan content",
+    "description": "Verifies that clicking the Titan destination tab navigates to the Titan page and displays Titan details.",
+    "category": "View Destination",
+    "priority": "Medium",
+    "steps": [
+      {
+        "type": "action",
+        "description": "Navigate to /destination-moon.html"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify text \"Moon\" is visible"
+      },
+      {
+        "type": "action",
+        "description": "Click on the \"Titan\" destination tab"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify URL contains \"/destination-titan.html\""
+      },
+      {
+        "type": "assertion",
+        "description": "Verify text \"Titan\" is visible"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify element \"Destination description\" is visible"
+      }
+    ]
+  },
+  {
+    "id": "TC012",
+    "title": "Destination pages have consistent destination tab navigation (Mars -> Moon)",
+    "description": "Verifies that destination tabs work from another destination page by returning to the Moon page from Mars.",
+    "category": "View Destination",
+    "priority": "Medium",
+    "steps": [
+      {
+        "type": "action",
+        "description": "Navigate to /destination-mars.html"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify text \"Mars\" is visible"
+      },
+      {
+        "type": "action",
+        "description": "Click on the \"Moon\" destination tab"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify URL contains \"/destination-moon.html\""
+      },
+      {
+        "type": "assertion",
+        "description": "Verify text \"Moon\" is visible"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify element \"Destination description\" is visible"
+      }
+    ]
+  },
+  {
+    "id": "TC013",
+    "title": "Moon page displays required destination details sections",
+    "description": "Verifies that the Moon destination page shows name, description, and travel details sections.",
+    "category": "View Destination",
+    "priority": "Medium",
+    "steps": [
+      {
+        "type": "action",
+        "description": "Navigate to /destination-moon.html"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify text \"Moon\" is visible"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify element \"Destination description\" is visible"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify text \"AVG. DISTANCE\" is visible"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify text \"EST. TRAVEL TIME\" is visible"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify element \"Destination image\" is visible"
+      }
+    ]
+  },
+  {
+    "id": "TC014",
+    "title": "Navigate from Commander to Engineer via crew dots and verify Engineer profile details render",
+    "description": "Verifies that clicking the Engineer dot from the Commander crew page navigates to the Engineer page and shows role, name, and bio.",
+    "category": "View Crew",
+    "priority": "High",
+    "steps": [
+      {
+        "type": "action",
+        "description": "Navigate to /crew-commander.html"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify URL contains \"/crew-commander.html\""
+      },
+      {
+        "type": "action",
+        "description": "Click the crew navigation dot for \"Engineer\""
+      },
+      {
+        "type": "assertion",
+        "description": "Verify URL contains \"/crew-engineer.html\""
+      },
+      {
+        "type": "assertion",
+        "description": "Verify text \"FLIGHT ENGINEER\" is visible"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify text \"Anousheh Ansari\" is visible"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify the crew biography text block is visible"
+      }
+    ]
+  },
+  {
+    "id": "TC015",
+    "title": "Navigate from Commander to Pilot via crew dots and verify Pilot profile details render",
+    "description": "Verifies that clicking the Pilot dot from the Commander crew page navigates to the Pilot page and shows role, name, and bio.",
+    "category": "View Crew",
+    "priority": "High",
+    "steps": [
+      {
+        "type": "action",
+        "description": "Navigate to /crew-commander.html"
+      },
+      {
+        "type": "action",
+        "description": "Click the crew navigation dot for \"Pilot\""
+      },
+      {
+        "type": "assertion",
+        "description": "Verify URL contains \"/crew-pilot.html\""
+      },
+      {
+        "type": "assertion",
+        "description": "Verify text \"PILOT\" is visible"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify text \"Victor Glover\" is visible"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify the crew biography text block is visible"
+      }
+    ]
+  },
+  {
+    "id": "TC016",
+    "title": "Navigate from Commander to Specialist via crew dots and verify Specialist profile details render",
+    "description": "Verifies that clicking the Specialist dot from the Commander crew page navigates to the Specialist page and shows role, name, and bio.",
+    "category": "View Crew",
+    "priority": "Medium",
+    "steps": [
+      {
+        "type": "action",
+        "description": "Navigate to /crew-commander.html"
+      },
+      {
+        "type": "action",
+        "description": "Click the crew navigation dot for \"Specialist\""
+      },
+      {
+        "type": "assertion",
+        "description": "Verify URL contains \"/crew-specialist.html\""
+      },
+      {
+        "type": "assertion",
+        "description": "Verify text \"MISSION SPECIALIST\" is visible"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify text \"Mark Shuttleworth\" is visible"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify the crew biography text block is visible"
+      }
+    ]
+  },
+  {
+    "id": "TC017",
+    "title": "Verify commander page shows commander profile details on initial load",
+    "description": "Verifies that the Commander crew page shows commander role, name, and bio without requiring any interactions.",
+    "category": "View Crew",
+    "priority": "High",
+    "steps": [
+      {
+        "type": "action",
+        "description": "Navigate to /crew-commander.html"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify URL contains \"/crew-commander.html\""
+      },
+      {
+        "type": "assertion",
+        "description": "Verify text \"COMMANDER\" is visible"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify text \"Douglas Hurley\" is visible"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify the crew biography text block is visible"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify the crew image is visible"
+      }
+    ]
+  },
+  {
+    "id": "TC018",
+    "title": "Pilot page: image fails to load but text content remains visible",
+    "description": "Validates resilience when the Pilot image asset is missing: broken image is acceptable while role/name/bio remain readable.",
+    "category": "View Crew",
+    "priority": "Medium",
+    "steps": [
+      {
+        "type": "action",
+        "description": "Navigate to /crew-commander.html"
+      },
+      {
+        "type": "action",
+        "description": "Click the crew navigation dot for \"Pilot\""
+      },
+      {
+        "type": "assertion",
+        "description": "Verify URL contains \"/crew-pilot.html\""
+      },
+      {
+        "type": "assertion",
+        "description": "Verify text \"PILOT\" is visible"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify text \"Victor Glover\" is visible"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify the crew biography text block is visible"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify the crew image area is visible"
+      }
+    ]
+  },
+  {
+    "id": "TC019",
+    "title": "Engineer page: verify crew navigation dots are present and switching to Commander works",
+    "description": "Ensures that navigation dots are available on a non-entry crew page and allow switching to another crew member page.",
+    "category": "View Crew",
+    "priority": "Medium",
+    "steps": [
+      {
+        "type": "action",
+        "description": "Navigate to /crew-engineer.html"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify URL contains \"/crew-engineer.html\""
+      },
+      {
+        "type": "assertion",
+        "description": "Verify the crew navigation dots control is visible"
+      },
+      {
+        "type": "action",
+        "description": "Click the crew navigation dot for \"Commander\""
+      },
+      {
+        "type": "assertion",
+        "description": "Verify URL contains \"/crew-commander.html\""
+      },
+      {
+        "type": "assertion",
+        "description": "Verify text \"COMMANDER\" is visible"
+      }
+    ]
+  },
+  {
+    "id": "TC020",
+    "title": "Crew pages: verify only one crew role heading is shown after navigation (no mixed content)",
+    "description": "Checks that after switching crew members, the page displays the correct role heading and does not show the previous member’s role heading.",
+    "category": "View Crew",
+    "priority": "Low",
+    "steps": [
+      {
+        "type": "action",
+        "description": "Navigate to /crew-commander.html"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify text \"COMMANDER\" is visible"
+      },
+      {
+        "type": "action",
+        "description": "Click the crew navigation dot for \"Engineer\""
+      },
+      {
+        "type": "assertion",
+        "description": "Verify URL contains \"/crew-engineer.html\""
+      },
+      {
+        "type": "assertion",
+        "description": "Verify text \"FLIGHT ENGINEER\" is visible"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify text \"COMMANDER\" is not visible"
+      }
+    ]
+  },
+  {
+    "id": "TC021",
+    "title": "Switch from Vehicle to Spaceport using numbered control (2)",
+    "description": "Verifies users can switch technologies from Vehicle to Spaceport and see Spaceport content and imagery.",
+    "category": "View Technology",
+    "priority": "High",
+    "steps": [
+      {
+        "type": "action",
+        "description": "Navigate to /technology-vehicle.html"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify URL contains \"/technology-vehicle.html\""
+      },
+      {
+        "type": "action",
+        "description": "Click on number \"2\" in the technology numbered controls"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify URL contains \"/technology-spaceport.html\""
+      },
+      {
+        "type": "assertion",
+        "description": "Verify text \"SPACEPORT\" is visible"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify element \"technology image\" is visible"
+      }
+    ]
+  },
+  {
+    "id": "TC022",
+    "title": "Switch from Vehicle to Capsule using numbered control (3)",
+    "description": "Verifies users can switch technologies from Vehicle to Capsule and see Capsule content and imagery.",
+    "category": "View Technology",
+    "priority": "High",
+    "steps": [
+      {
+        "type": "action",
+        "description": "Navigate to /technology-vehicle.html"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify URL contains \"/technology-vehicle.html\""
+      },
+      {
+        "type": "action",
+        "description": "Click on number \"3\" in the technology numbered controls"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify URL contains \"/technology-capsule.html\""
+      },
+      {
+        "type": "assertion",
+        "description": "Verify text \"CAPSULE\" is visible"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify element \"technology image\" is visible"
+      }
+    ]
+  },
+  {
+    "id": "TC023",
+    "title": "Switch from Spaceport to Vehicle using numbered control (1)",
+    "description": "Verifies users can navigate back to Vehicle from Spaceport using the numbered controls.",
+    "category": "View Technology",
+    "priority": "Medium",
+    "steps": [
+      {
+        "type": "action",
+        "description": "Navigate to /technology-spaceport.html"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify URL contains \"/technology-spaceport.html\""
+      },
+      {
+        "type": "action",
+        "description": "Click on number \"1\" in the technology numbered controls"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify URL contains \"/technology-vehicle.html\""
+      },
+      {
+        "type": "assertion",
+        "description": "Verify text \"VEHICLE\" is visible"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify element \"technology image\" is visible"
+      }
+    ]
+  },
+  {
+    "id": "TC024",
+    "title": "Switch from Capsule to Spaceport using numbered control (2)",
+    "description": "Verifies users can navigate from Capsule to Spaceport and see the Spaceport details.",
+    "category": "View Technology",
+    "priority": "Medium",
+    "steps": [
+      {
+        "type": "action",
+        "description": "Navigate to /technology-capsule.html"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify URL contains \"/technology-capsule.html\""
+      },
+      {
+        "type": "action",
+        "description": "Click on number \"2\" in the technology numbered controls"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify URL contains \"/technology-spaceport.html\""
+      },
+      {
+        "type": "assertion",
+        "description": "Verify text \"SPACEPORT\" is visible"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify element \"technology image\" is visible"
+      }
+    ]
+  },
+  {
+    "id": "TC025",
+    "title": "Technology page core content is visible on initial load (Vehicle)",
+    "description": "Verifies the Vehicle technology page shows required visible UI elements: heading, description, and image area.",
+    "category": "View Technology",
+    "priority": "High",
+    "steps": [
+      {
+        "type": "action",
+        "description": "Navigate to /technology-vehicle.html"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify URL contains \"/technology-vehicle.html\""
+      },
+      {
+        "type": "assertion",
+        "description": "Verify text \"LAUNCH\" is visible"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify text \"VEHICLE\" is visible"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify element \"technology description\" is visible"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify element \"technology image\" is visible"
+      }
+    ]
+  },
+  {
+    "id": "TC026",
+    "title": "Technology numbered controls are present and usable (Vehicle page)",
+    "description": "Verifies the numbered controls (1, 2, 3) are visible on the technology page and can be clicked to navigate.",
+    "category": "View Technology",
+    "priority": "High",
+    "steps": [
+      {
+        "type": "action",
+        "description": "Navigate to /technology-vehicle.html"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify element \"numbered control 1\" is visible"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify element \"numbered control 2\" is visible"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify element \"numbered control 3\" is visible"
+      },
+      {
+        "type": "action",
+        "description": "Click on number \"2\" in the technology numbered controls"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify URL contains \"/technology-spaceport.html\""
+      }
+    ]
+  },
+  {
+    "id": "TC027",
+    "title": "Rapid switching between technologies lands on the last selected page",
+    "description": "Verifies that quickly selecting multiple numbered controls results in the final selected technology being displayed.",
+    "category": "View Technology",
+    "priority": "Medium",
+    "steps": [
+      {
+        "type": "action",
+        "description": "Navigate to /technology-vehicle.html"
+      },
+      {
+        "type": "action",
+        "description": "Click on number \"2\" in the technology numbered controls"
+      },
+      {
+        "type": "action",
+        "description": "Click on number \"3\" in the technology numbered controls"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify URL contains \"/technology-capsule.html\""
+      },
+      {
+        "type": "assertion",
+        "description": "Verify text \"CAPSULE\" is visible"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify element \"technology image\" is visible"
+      }
+    ]
+  },
+  {
+    "id": "TC028",
+    "title": "Slow-loading imagery does not block technology text content (Capsule)",
+    "description": "Verifies that even if the image is slow to appear, the Capsule text content becomes visible promptly and the image area eventually appears.",
+    "category": "View Technology",
+    "priority": "Low",
+    "steps": [
+      {
+        "type": "action",
+        "description": "Navigate to /technology-vehicle.html"
+      },
+      {
+        "type": "action",
+        "description": "Click on number \"3\" in the technology numbered controls"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify URL contains \"/technology-capsule.html\""
+      },
+      {
+        "type": "assertion",
+        "description": "Verify text \"CAPSULE\" is visible"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify element \"technology description\" is visible"
+      },
+      {
+        "type": "action",
+        "description": "Wait for element \"technology image\" to be visible"
+      }
+    ]
+  }
+]

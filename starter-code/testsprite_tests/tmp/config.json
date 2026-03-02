@@ -1,0 +1,17 @@
+{
+  "status": "commited",
+  "type": "frontend",
+  "scope": "codebase",
+  "localEndpoint": "http://localhost:5500",
+  "executionArgs": {
+    "projectName": "starter-code",
+    "projectPath": "c:\\Users\\User\\Desktop\\Frontend-Mentor-Challenge\\space-tourism-website-main\\starter-code",
+    "testIds": [],
+    "additionalInstruction": "",
+    "envs": {
+      "API_KEY": "sk-user-fzAxW8RQt_QZsIki6pXmOdTSApremPGRtXFIhRtm0cAzwZqbaaVtE9_JweLlPEowTEA-ovhEYUL8-NDzFa_scuMxt216KcLYEHPng9sdgNIGFnFslzsk13R49OdaJk_CRwE"
+    }
+  },
+  "serverPort": 55870,
+  "proxy": "http://b3c90975-57dd-4a59-925d-b83277633bcf:OLYttF4sfW7tDHtuy0CmSCm4hzBUJLRM@tun.testsprite.com:8080"
+}

@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/favicon-32x32.png"
+    />
+    <link rel="stylesheet" href="./assets/css/style.css" />
+    <title>Frontend Mentor | Space Tourism — Technology: Spaceport</title>
+    <meta name="description" content="Spaceport technology breakdown." />
+  </head>
+  <body
+    class="bg-technology-mobile md:bg-technology-tablet lg:bg-technology-desktop min-h-screen flex flex-col"
+  >
+    <!-- HEADER -->
+    <header class="primary-header mt-6 md:mt-0 lg:mt-10">
+      <a href="index.html" class="logo-link">
+        <img
+          src="./assets/shared/logo.svg"
+          alt="Space Tourism"
+          width="48"
+          height="48"
+        />
+      </a>
+      <div class="header-rule"></div>
+
+      <button
+        class="mobile-toggle"
+        id="open-nav"
+        aria-expanded="false"
+        aria-controls="mobile-drawer"
+      >
+        <i data-lucide="menu" class="w-8 h-8 text-accent"></i>
+      </button>
+
+      <nav>
+        <ul class="primary-nav" role="list">
+          <li>
+            <a href="index.html"><span>00</span> Home</a>
+          </li>
+          <li>
+            <a href="destination-moon.html"><span>01</span> Destination</a>
+          </li>
+          <li>
+            <a href="crew-commander.html"><span>02</span> Crew</a>
+          </li>
+          <li>
+            <a href="technology-vehicle.html" class="active" aria-current="page"
+              ><span>03</span> Technology</a
+            >
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <div class="mobile-drawer" id="mobile-drawer">
+      <button class="mobile-drawer-close" id="close-nav">
+        <i data-lucide="x" class="w-10 h-10 text-accent"></i>
+      </button>
+      <a href="index.html"><span>00</span> Home</a>
+      <a href="destination-moon.html"><span>01</span> Destination</a>
+      <a href="crew-commander.html"><span>02</span> Crew</a>
+      <a href="technology-vehicle.html" class="active"
+        ><span>03</span> Technology</a
+      >
+    </div>
+
+    <!-- MAIN -->
+    <main class="tech-main">
+      <p class="section-title tech-title">
+        <span class="n">03</span> Space launch 101
+      </p>
+
+      <!-- Landscape image (mobile/tablet only) -->
+      <img
+        src="./assets/technology/image-spaceport-landscape.jpg"
+        alt="Spaceport"
+        class="tech-landscape"
+      />
+
+      <div class="tech-grid">
+        <div class="tech-left">
+          <!-- Number buttons -->
+          <div class="num-nav">
+            <a
+              href="technology-vehicle.html"
+              class="num-btn"
+              aria-current="false"
+              >1</a
+            >
+            <a
+              href="technology-spaceport.html"
+              class="num-btn active"
+              aria-current="true"
+              >2</a
+            >
+            <a
+              href="technology-capsule.html"
+              class="num-btn"
+              aria-current="false"
+              >3</a
+            >
+          </div>
+
+          <!-- Text info -->
+          <div>
+            <p class="tech-label">The terminology…</p>
+            <h1 class="tech-name">Spaceport</h1>
+            <p class="tech-desc">
+              A spaceport or cosmodrome is a site for launching (or receiving)
+              spacecraft, by analogy to the seaport for ships or airport for
+              aircraft. Based in the famous Cape Canaveral, our spaceport is
+              ideally situated to take advantage of the Earth's rotation for
+              launch.
+            </p>
+          </div>
+        </div>
+
+        <!-- Portrait image (desktop only) -->
+        <div class="tech-portrait">
+          <img
+            src="./assets/technology/image-spaceport-portrait.jpg"
+            alt="Spaceport"
+          />
+        </div>
+      </div>
+    </main>
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+      lucide.createIcons();
+      (function () {
+        var open = document.getElementById("open-nav");
+        var close = document.getElementById("close-nav");
+        var drawer = document.getElementById("mobile-drawer");
+        open.addEventListener("click", function () {
+          drawer.classList.add("open");
+          open.setAttribute("aria-expanded", "true");
+        });
+        close.addEventListener("click", function () {
+          drawer.classList.remove("open");
+          open.setAttribute("aria-expanded", "false");
+        });
+      })();
+    </script>
+  </body>
+</html>

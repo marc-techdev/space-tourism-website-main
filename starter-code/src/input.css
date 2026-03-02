@@ -1,0 +1,333 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;700&family=Barlow:wght@400;700&family=Bellefair&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  *, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    @apply bg-dark bg-cover bg-bottom bg-no-repeat min-h-screen flex flex-col text-accent font-barlow overflow-x-hidden;
+  }
+}
+
+@layer components {
+  /* Typography Utility Components (from design system) */
+  .heading-1 {
+    @apply font-bellefair uppercase text-light leading-none text-[clamp(5rem,14vw,9.375rem)];
+  }
+  .heading-2 {
+    @apply font-bellefair text-light uppercase text-[clamp(3.5rem,8vw,6.25rem)];
+  }
+  .heading-3 {
+    @apply font-bellefair text-light uppercase text-[3.5rem];
+  }
+  .heading-4 {
+    @apply font-bellefair text-light uppercase text-[2rem];
+  }
+  .heading-5 {
+    @apply font-barlow-condensed text-accent uppercase tracking-[4.72px] text-[clamp(1rem,2.2vw,1.75rem)];
+  }
+  .subheading-1 {
+    @apply font-bellefair text-light uppercase text-[1.75rem];
+  }
+  .subheading-2 {
+    @apply font-barlow-condensed text-accent uppercase tracking-[2.35px] text-[0.875rem];
+  }
+  .nav-text {
+    @apply font-barlow-condensed text-light uppercase tracking-[2.7px] text-[1rem];
+  }
+  .body-text {
+    @apply font-barlow text-accent text-[clamp(0.9375rem,1.5vw,1.125rem)] leading-[1.78];
+  }
+
+  /* Header */
+  .primary-header {
+    @apply flex items-center px-[clamp(1.5rem,6vw,3.5rem)];
+  }
+
+  .logo-link img {
+    @apply w-12 h-12 block shrink-0;
+  }
+
+  .header-rule {
+    @apply hidden lg:block h-px bg-light/25 flex-1 relative z-10 -mr-8;
+  }
+
+  /* Primary Navigation */
+  .primary-nav {
+    @apply hidden md:flex items-stretch gap-[clamp(2rem,5vw,3.25rem)] px-[clamp(3rem,8vw,10.5rem)] bg-light/[0.04] backdrop-blur-[40px];
+  }
+
+  .primary-nav a {
+    @apply nav-text flex items-center gap-2 py-9 border-b-[3px] border-transparent transition-colors duration-300 whitespace-nowrap;
+  }
+
+  .primary-nav a span {
+    @apply font-bold;
+  }
+
+  .primary-nav a:hover {
+    @apply border-light/50;
+  }
+
+  .primary-nav a.active {
+    @apply border-light;
+  }
+
+  /* Mobile Nav */
+  .mobile-toggle {
+    @apply md:hidden block ml-auto bg-transparent border-0 cursor-pointer p-4 transition-opacity duration-300 hover:opacity-70;
+  }
+
+  .mobile-drawer {
+    @apply fixed inset-y-0 right-0 w-64 z-50 bg-light/[0.04] backdrop-blur-[40px] flex-col pt-28 pl-8 gap-8 hidden;
+  }
+
+  .mobile-drawer.open {
+    @apply flex;
+  }
+
+  .mobile-drawer-close {
+    @apply absolute top-8 right-8 bg-transparent border-0 cursor-pointer p-2 transition-opacity duration-300 hover:opacity-70;
+  }
+
+  .mobile-drawer a {
+    @apply nav-text flex items-center gap-3 pr-6 py-1 border-r-[3px] border-transparent transition-colors duration-300;
+  }
+
+  .mobile-drawer a span {
+    @apply font-bold;
+  }
+
+  .mobile-drawer a:hover {
+    @apply border-light/50;
+  }
+
+  .mobile-drawer a.active {
+    @apply border-light;
+  }
+
+  /* Section Title */
+  .section-title {
+    @apply heading-5 flex items-center gap-5;
+  }
+
+  .section-title .n {
+    @apply font-bold text-light/25 tracking-[4.72px];
+  }
+
+  /* Explore Button */
+  .btn-explore {
+    @apply inline-flex items-center justify-center bg-light text-dark font-bellefair text-[clamp(1.25rem,2vw,2rem)] tracking-[0.15em] uppercase no-underline rounded-full w-[clamp(9rem,19vw,17.125rem)] h-[clamp(9rem,19vw,17.125rem)] cursor-pointer transition-shadow duration-[400ms] shrink-0;
+  }
+
+  .btn-explore:hover {
+    @apply shadow-[0_0_0_clamp(1.5rem,5vw,5.5rem)_rgba(255,255,255,0.1)];
+  }
+
+  /* Destination Tabs */
+  .tabs {
+    @apply flex items-center gap-8 list-none;
+  }
+
+  .tab {
+    @apply font-barlow-condensed text-[clamp(0.75rem,1.5vw,1rem)] tracking-[2.7px] uppercase text-accent no-underline pb-3 border-b-[3px] border-transparent transition-colors duration-300 cursor-pointer;
+  }
+
+  .tab:hover {
+    @apply text-light border-light/50;
+  }
+
+  .tab.active {
+    @apply text-light border-light;
+  }
+
+  /* Destination Stats */
+  .stat-row {
+    @apply flex flex-wrap gap-10 pt-7 mt-7 border-t border-light/25;
+  }
+
+  .stat-item {
+    @apply flex flex-col gap-3;
+  }
+
+  .stat-label {
+    @apply subheading-2 mb-0;
+  }
+
+  .stat-value {
+    @apply subheading-1 text-light;
+  }
+
+  /* Crew Components */
+  .crew-main {
+    @apply flex-1 flex flex-col overflow-hidden;
+  }
+
+  .crew-title {
+    @apply pt-[clamp(1.5rem,4vw,5rem)] px-[clamp(1.5rem,8vw,10rem)] mb-0 lg:mb-[min(1rem,1vh)];
+  }
+
+  .crew-grid {
+    @apply flex-1 flex flex-col-reverse lg:flex-row items-center lg:items-end;
+  }
+
+  .crew-text {
+    @apply text-center lg:text-left w-full lg:max-w-[55%] px-[clamp(1.5rem,8vw,10rem)] pb-[clamp(2rem,5vw,7.5rem)] lg:shrink-0;
+  }
+
+  .crew-photo {
+    @apply w-full flex items-end justify-center lg:justify-end border-b border-light/10 lg:border-none h-[clamp(13rem,35vw,44.5rem)] lg:h-auto lg:min-h-0 lg:flex-1 lg:self-stretch;
+  }
+
+  .crew-img {
+    @apply h-full object-contain object-bottom max-h-[712px] lg:max-h-none;
+  }
+
+  .crew-role {
+    @apply font-bellefair text-[clamp(1rem,2.5vw,2rem)] uppercase text-light/50 mb-2;
+  }
+
+  .crew-name {
+    @apply font-bellefair text-[clamp(1.5rem,4vw,3.5rem)] uppercase text-light leading-[1.1] mb-4;
+  }
+
+  .crew-bio {
+    @apply body-text max-w-[27.75rem] mx-auto lg:mx-0 mb-[clamp(2rem,4vw,6rem)];
+  }
+
+  /* Technology Components */
+  .tech-main {
+    @apply flex-1 flex flex-col overflow-hidden lg:overflow-visible;
+  }
+
+  .tech-title {
+    @apply pt-[clamp(1.5rem,4vw,5rem)] px-[clamp(1.5rem,8vw,10rem)] mb-[clamp(1.5rem,4vw,3.5rem)];
+  }
+
+  .tech-landscape {
+    @apply w-full h-[clamp(10.625rem,24vw,19.375rem)] object-cover shrink-0 block lg:hidden;
+  }
+
+  .tech-grid {
+    @apply flex-1 flex flex-col lg:flex-row items-center lg:justify-between px-[clamp(1.5rem,5vw,5rem)] lg:pr-0 lg:pl-[clamp(3rem,8vw,10.25rem)] py-[clamp(2rem,5vw,5rem)] gap-8 lg:gap-[clamp(2rem,5vw,5rem)];
+  }
+
+  .tech-left {
+    @apply flex flex-col lg:flex-row items-center gap-[2.5rem] lg:gap-[5rem] text-center lg:text-left flex-1;
+  }
+
+  .tech-portrait {
+    @apply hidden lg:block shrink-0 self-stretch w-[clamp(20rem,35vw,32.25rem)];
+  }
+
+  .tech-portrait img {
+    @apply w-full h-full object-cover;
+  }
+
+  .tech-label {
+    @apply font-barlow-condensed text-[0.875rem] tracking-[2.35px] uppercase text-accent mb-4;
+  }
+
+  .tech-name {
+    @apply font-bellefair text-[clamp(1.5rem,3.5vw,3.5rem)] uppercase text-light leading-[1.1] mb-4;
+  }
+
+  .tech-desc {
+    @apply body-text max-w-[27.75rem];
+  }
+
+  .dot-nav {
+    @apply flex justify-center lg:justify-start gap-4 lg:gap-6 items-center;
+  }
+
+  .dot-btn {
+    @apply block w-[15px] h-[15px] rounded-full bg-light/[0.17] cursor-pointer transition-colors duration-300 shrink-0;
+  }
+
+  .dot-btn:hover {
+    @apply bg-light/50;
+  }
+
+  .dot-btn.active {
+    @apply bg-light;
+  }
+
+  /* Technology Number Buttons */
+  .num-nav {
+    @apply flex flex-row lg:flex-col gap-4 lg:gap-8;
+  }
+
+  .num-btn {
+    @apply inline-flex items-center justify-center font-bellefair text-[clamp(1rem,1.75vw,2rem)] uppercase text-light rounded-full border border-light/25 cursor-pointer no-underline shrink-0 w-[clamp(2.5rem,4.5vw,5rem)] h-[clamp(2.5rem,4.5vw,5rem)] transition-colors duration-300;
+  }
+
+  .num-btn:hover {
+    @apply border-light;
+  }
+
+  .num-btn.active {
+    @apply bg-light text-dark border-light;
+  }
+
+  /* Layout wrappers */
+  .page-main {
+    @apply flex-1 grid items-end px-[clamp(1.5rem,8vw,10rem)] pb-[clamp(3rem,8vw,8rem)] pt-[clamp(2rem,4vw,4rem)];
+  }
+
+  .hero-grid {
+    @apply grid grid-cols-1 lg:grid-cols-2 lg:items-end justify-items-center lg:justify-items-start gap-[clamp(5rem,10vw,12rem)] w-full;
+  }
+
+  .hero-text {
+    @apply text-center lg:text-left max-w-[444px] flex flex-col gap-6;
+  }
+
+  .hero-subtitle {
+    @apply heading-5 mb-0;
+  }
+
+  .hero-title {
+    @apply heading-1 mb-0;
+  }
+
+  /* Destination pages */
+  .dest-main {
+    @apply flex flex-col flex-1 px-[clamp(1.5rem,6vw,5rem)] pb-[clamp(2rem,6vw,5rem)];
+  }
+
+  .dest-title {
+    @apply pt-[clamp(1.5rem,4vw,5rem)] pb-[clamp(2rem,5vw,4rem)];
+  }
+
+  .dest-content {
+    @apply flex flex-col lg:flex-row items-center xl:justify-between gap-[2rem] lg:gap-[5rem] flex-1;
+  }
+
+  .planet-img {
+    @apply w-[clamp(10.625rem,28vw,27.8125rem)] h-[clamp(10.625rem,28vw,27.8125rem)] object-contain shrink-0 animate-[spin_60s_linear_infinite];
+  }
+
+  .dest-info {
+    @apply w-full max-w-[32rem] text-center xl:text-left flex flex-col;
+  }
+
+  .dest-tabs-container {
+    @apply flex items-center justify-center xl:justify-start gap-8 list-none mb-8;
+  }
+
+  .dest-name {
+    @apply font-bellefair text-[clamp(3.5rem,10vw,6.25rem)] uppercase text-light leading-[1.15] mb-3;
+  }
+
+  .dest-desc {
+    @apply body-text pb-7;
+  }
+}
+

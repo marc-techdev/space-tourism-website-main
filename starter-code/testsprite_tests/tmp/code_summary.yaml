@@ -1,0 +1,93 @@
+version: "2"
+type: frontend
+tech_stack:
+  - HTML
+  - Vanilla JS
+  - TailwindCSS
+routes:
+  - path: /index.html
+    file: index.html
+    auth_required: false
+    description: Home page
+  - path: /destination-moon.html
+    file: destination-moon.html
+    auth_required: false
+    description: Destination Moon page
+  - path: /destination-mars.html
+    file: destination-mars.html
+    auth_required: false
+    description: Destination Mars page
+  - path: /destination-europa.html
+    file: destination-europa.html
+    auth_required: false
+    description: Destination Europa page
+  - path: /destination-titan.html
+    file: destination-titan.html
+    auth_required: false
+    description: Destination Titan page
+  - path: /crew-commander.html
+    file: crew-commander.html
+    auth_required: false
+    description: Crew Commander page
+  - path: /crew-engineer.html
+    file: crew-engineer.html
+    auth_required: false
+    description: Crew Engineer page
+  - path: /crew-pilot.html
+    file: crew-pilot.html
+    auth_required: false
+    description: Crew Pilot page
+  - path: /crew-specialist.html
+    file: crew-specialist.html
+    auth_required: false
+    description: Crew Specialist page
+  - path: /technology-vehicle.html
+    file: technology-vehicle.html
+    auth_required: false
+    description: Technology Vehicle page
+  - path: /technology-spaceport.html
+    file: technology-spaceport.html
+    auth_required: false
+    description: Technology Spaceport page
+  - path: /technology-capsule.html
+    file: technology-capsule.html
+    auth_required: false
+    description: Technology Capsule page
+features:
+  - name: Navigation
+    description: Navigate between different sections
+    files:
+      - index.html
+    entry_route: /index.html
+    user_interactions:
+      - Click navigation links to visit different pages
+    api_calls: []
+    auth_required: false
+  - name: View Destination
+    description: View details of different destinations
+    files:
+      - destination-moon.html
+    entry_route: /destination-moon.html
+    user_interactions:
+      - Click tabs to switch between destinations
+    api_calls: []
+    auth_required: false
+  - name: View Crew
+    description: View details of different crew members
+    files:
+      - crew-commander.html
+    entry_route: /crew-commander.html
+    user_interactions:
+      - Click dots to switch between crew members
+    api_calls: []
+    auth_required: false
+  - name: View Technology
+    description: View details of space technologies
+    files:
+      - technology-vehicle.html
+    entry_route: /technology-vehicle.html
+    user_interactions:
+      - Click numbers to switch between technologies
+    api_calls: []
+    auth_required: false
+known_limitations: []

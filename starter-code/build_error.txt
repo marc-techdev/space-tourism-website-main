@@ -1,0 +1,695 @@
+
+Rebuilding...
+CssSyntaxError: tailwindcss: C:\Users\User\Desktop\Frontend-Mentor-Challenge\space-tourism-website-main\starter-code\src\input.css:127:5: The `duration-400` class does not exist. If `duration-400` is a custom class, make sure it is defined within a `@layer` directive.
+    at Input.error (C:\Users\User\node_modules\postcss\lib\input.js:135:16)
+    at AtRule.error (C:\Users\User\node_modules\postcss\lib\node.js:146:32)
+    at processApply (C:\Users\User\node_modules\tailwindcss\lib\lib\expandApplyAtRules.js:380:29)
+    at C:\Users\User\node_modules\tailwindcss\lib\lib\expandApplyAtRules.js:551:9
+    at C:\Users\User\node_modules\tailwindcss\lib\processTailwindFeatures.js:55:50
+    at async Object.Once (C:\Users\User\node_modules\tailwindcss\lib\cli\build\plugin.js:248:17)
+    at async LazyResult.runAsync (C:\Users\User\node_modules\postcss\lib\lazy-result.js:293:11)
+    at async build (C:\Users\User\node_modules\tailwindcss\lib\cli\build\index.js:49:9) {
+  reason: 'The `duration-400` class does not exist. If `duration-400` is a custom class, make sure it is defined within a `@layer` directive.',
+  file: 'C:\\Users\\User\\Desktop\\Frontend-Mentor-Challenge\\space-tourism-website-main\\starter-code\\src\\input.css',
+  source: "@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;700&family=Barlow:wght@400;700&family=Bellefair&display=swap');\r\n" +
+    '\r\n' +
+    '@tailwind base;\r\n' +
+    '@tailwind components;\r\n' +
+    '@tailwind utilities;\r\n' +
+    '\r\n' +
+    '@layer base {\r\n' +
+    '  *, *::before, *::after {\r\n' +
+    '    box-sizing: border-box;\r\n' +
+    '    margin: 0;\r\n' +
+    '    padding: 0;\r\n' +
+    '  }\r\n' +
+    '\r\n' +
+    '  body {\r\n' +
+    '    @apply bg-dark bg-cover bg-bottom bg-no-repeat min-h-screen flex flex-col text-accent font-barlow overflow-x-hidden;\r\n' +
+    '  }\r\n' +
+    '}\r\n' +
+    '\r\n' +
+    '@layer components {\r\n' +
+    '  /* Typography Utility Components (from design system) */\r\n' +
+    '  .heading-1 {\r\n' +
+    '    @apply font-bellefair uppercase text-light leading-none text-[clamp(5rem,14vw,9.375rem)];\r\n' +
+    '  }\r\n' +
+    '  .heading-2 {\r\n' +
+    '    @apply font-bellefair text-light uppercase text-[clamp(3.5rem,8vw,6.25rem)];\r\n' +
+    '  }\r\n' +
+    '  .heading-3 {\r\n' +
+    '    @apply font-bellefair text-light uppercase text-[3.5rem];\r\n' +
+    '  }\r\n' +
+    '  .heading-4 {\r\n' +
+    '    @apply font-bellefair text-light uppercase text-[2rem];\r\n' +
+    '  }\r\n' +
+    '  .heading-5 {\r\n' +
+    '    @apply font-barlow-condensed text-accent uppercase tracking-[4.72px] text-[clamp(1rem,2.2vw,1.75rem)];\r\n' +
+    '  }\r\n' +
+    '  .subheading-1 {\r\n' +
+    '    @apply font-bellefair text-light uppercase text-[1.75rem];\r\n' +
+    '  }\r\n' +
+    '  .subheading-2 {\r\n' +
+    '    @apply font-barlow-condensed text-accent uppercase tracking-[2.35px] text-[0.875rem];\r\n' +
+    '  }\r\n' +
+    '  .nav-text {\r\n' +
+    '    @apply font-barlow-condensed text-light uppercase tracking-[2.7px] text-[1rem];\r\n' +
+    '  }\r\n' +
+    '  .body-text {\r\n' +
+    '    @apply font-barlow text-accent text-[clamp(0.9375rem,1.5vw,1.125rem)] leading-[1.78];\r\n' +
+    '  }\r\n' +
+    '\r\n' +
+    '  /* Header */\r\n' +
+    '  .primary-header {\r\n' +
+    '    @apply flex items-center px-[clamp(1.5rem,6vw,3.5rem)];\r\n' +
+    '  }\r\n' +
+    '\r\n' +
+    '  .logo-link img {\r\n' +
+    '    @apply w-12 h-12 block shrink-0;\r\n' +
+    '  }\r\n' +
+    '\r\n' +
+    '  .header-rule {\r\n' +
+    '    @apply hidden lg:block h-px bg-light/25 flex-1 relative z-10 -mr-8;\r\n' +
+    '  }\r\n' +
+    '\r\n' +
+    '  /* Primary Navigation */\r\n' +
+    '  .primary-nav {\r\n' +
+    '    @apply hidden md:flex items-stretch gap-[clamp(2rem,5vw,3.25rem)] px-[clamp(3rem,8vw,10.5rem)] bg-light/[0.04] backdrop-blur-[40px];\r\n' +
+    '  }\r\n' +
+    '\r\n' +
+    '  .primary-nav a {\r\n' +
+    '    @apply nav-text flex items-center gap-2 py-9 border-b-[3px] border-transparent transition-colors duration-300 whitespace-nowrap;\r\n' +
+    '  }\r\n' +
+    '\r\n' +
+    '  .primary-nav a span {\r\n' +
+    '    @apply font-bold;\r\n' +
+    '  }\r\n' +
+    '\r\n' +
+    '  .primary-nav a:hover {\r\n' +
+    '    @apply border-light/50;\r\n' +
+    '  }\r\n' +
+    '\r\n' +
+    '  .primary-nav a.active {\r\n' +
+    '    @apply border-light;\r\n' +
+    '  }\r\n' +
+    '\r\n' +
+    '  /* Mobile Nav */\r\n' +
+    '  .mobile-toggle {\r\n' +
+    '    @apply md:hidden block ml-auto bg-transparent border-0 cursor-pointer p-4 transition-opacity duration-300 hover:opacity-70;\r\n' +
+    '  }\r\n' +
+    '\r\n' +
+    '  .mobile-drawer {\r\n' +
+    '    @apply fixed inset-y-0 right-0 w-64 z-50 bg-light/[0.04] backdrop-blur-[40px] flex-col pt-28 pl-8 gap-8 hidden;\r\n' +
+    '  }\r\n' +
+    '\r\n' +
+    '  .mobile-drawer.open {\r\n' +
+    '    @apply flex;\r\n' +
+    '  }\r\n' +
+    '\r\n' +
+    '  .mobile-drawer-close {\r\n' +
+    '    @apply absolute top-8 right-8 bg-transparent border-0 cursor-pointer p-2 transition-opacity duration-300 hover:opacity-70;\r\n' +
+    '  }\r\n' +
+    '\r\n' +
+    '  .mobile-drawer a {\r\n' +
+    '    @apply nav-text flex items-center gap-3 pr-6 py-1 border-r-[3px] border-transparent transition-colors duration-300;\r\n' +
+    '  }\r\n' +
+    '\r\n' +
+    '  .mobile-drawer a span {\r\n' +
+    '    @apply font-bold;\r\n' +
+    '  }\r\n' +
+    '\r\n' +
+    '  .mobile-drawer a:hover {\r\n' +
+    '    @apply border-light/50;\r\n' +
+    '  }\r\n' +
+    '\r\n' +
+    '  .mobile-drawer a.active {\r\n' +
+    '    @apply border-light;\r\n' +
+    '  }\r\n' +
+    '\r\n' +
+    '  /* Section Title */\r\n' +
+    '  .section-title {\r\n' +
+    '    @apply heading-5 flex items-center gap-5;\r\n' +
+    '  }\r\n' +
+    '\r\n' +
+    '  .section-title .n {\r\n' +
+    '    @apply font-bold text-light/25 tracking-[4.72px];\r\n' +
+    '  }\r\n' +
+    '\r\n' +
+    '  /* Explore Button */\r\n' +
+    '  .btn-explore {\r\n' +
+    '    @apply inline-flex items-center justify-center bg-light text-dark font-bellefair text-[clamp(1.25rem,2vw,2rem)] tracking-[0.15em] uppercase no-underline rounded-full w-[clamp(9rem,19vw,17.125rem)] h-[clamp(9rem,19vw,17.125rem)] cursor-pointer transition-shadow duration-400 shrink-0;\r\n' +
+    '  }\r\n' +
+    '\r\n' +
+    '  .btn-explore:hover {\r\n' +
+    '    @apply shadow-[0_0_0_clamp(1.5rem,5vw,5.5rem)_rgba(255,255,255,0.1)];\r\n' +
+    '  }\r\n' +
+    '\r\n' +
+    '  /* Destination Tabs */\r\n' +
+    '  .tabs {\r\n' +
+    '    @apply flex items-center gap-8 list-none;\r\n' +
+    '  }\r\n' +
+    '\r\n' +
+    '  .tab {\r\n' +
+    '    @apply font-barlow-condensed text-[clamp(0.75rem,1.5vw,1rem)] tracking-[2.7px] uppercase text-accent no-underline pb-3 border-b-[3px] border-transparent transition-colors duration-300 cursor-pointer;\r\n' +
+    '  }\r\n' +
+    '\r\n' +
+    '  .tab:hover {\r\n' +
+    '    @apply text-light border-light/50;\r\n' +
+    '  }\r\n' +
+    '\r\n' +
+    '  .tab.active {\r\n' +
+    '    @apply text-light border-light;\r\n' +
+    '  }\r\n' +
+    '\r\n' +
+    '  /* Destination Stats */\r\n' +
+    '  .stat-row {\r\n' +
+    '    @apply flex flex-wrap gap-10 pt-7 mt-7 border-t border-light/25;\r\n' +
+    '  }\r\n' +
+    '\r\n' +
+    '  .stat-item {\r\n' +
+    '    @apply flex flex-col gap-3;\r\n' +
+    '  }\r\n' +
+    '\r\n' +
+    '  .stat-label {\r\n' +
+    '    @apply subheading-2 mb-0;\r\n' +
+    '  }\r\n' +
+    '\r\n' +
+    '  .stat-value {\r\n' +
+    '    @apply subheading-1 text-light;\r\n' +
+    '  }\r\n' +
+    '\r\n' +
+    '  /* Crew Components */\r\n' +
+    '  .crew-main {\r\n' +
+    '    @apply flex-1 flex flex-col overflow-hidden;\r\n' +
+    '  }\r\n' +
+    '\r\n' +
+    '  .crew-title {\r\n' +
+    '    @apply pt-[clamp(1.5rem,4vw,5rem)] px-[clamp(1.5rem,8vw,10rem)] mb-0 lg:mb-[min(1rem,1vh)];\r\n' +
+    '  }\r\n' +
+    '\r\n' +
+    '  .crew-grid {\r\n' +
+    '    @apply flex-1 flex flex-col-reverse lg:flex-row items-center lg:items-end;\r\n' +
+    '  }\r\n' +
+    '\r\n' +
+    '  .crew-text {\r\n' +
+    '    @apply text-center lg:text-left w-full lg:max-w-[55%] px-[clamp(1.5rem,8vw,10rem)] pb-[clamp(2rem,5vw,7.5rem)] lg:shrink-0;\r\n' +
+    '  }\r\n' +
+    '\r\n' +
+    '  .crew-photo {\r\n' +
+    '    @apply w-full flex items-end justify-center lg:justify-end border-b border-light/10 lg:border-none h-[clamp(13rem,35vw,44.5rem)] lg:h-auto lg:min-h-0 lg:flex-1 lg:self-stretch;\r\n' +
+    '  }\r\n' +
+    '\r\n' +
+    '  .crew-img {\r\n' +
+    '    @apply h-full object-contain object-bottom max-h-[712px] lg:max-h-none;\r\n' +
+    '  }\r\n' +
+    '\r\n' +
+    '  .crew-role {\r\n' +
+    '    @apply font-bellefair text-[clamp(1rem,2.5vw,2rem)] uppercase text-light/50 mb-2;\r\n' +
+    '  }\r\n' +
+    '\r\n' +
+    '  .crew-name {\r\n' +
+    '    @apply font-bellefair text-[clamp(1.5rem,4vw,3.5rem)] uppercase text-light leading-[1.1] mb-4;\r\n' +
+    '  }\r\n' +
+    '\r\n' +
+    '  .crew-bio {\r\n' +
+    '    @apply body-text max-w-[27.75rem] mx-auto lg:mx-0 mb-[clamp(2rem,4vw,6rem)];\r\n' +
+    '  }\r\n' +
+    '\r\n' +
+    '  /* Technology Components */\r\n' +
+    '  .tech-main {\r\n' +
+    '    @apply flex-1 flex flex-col overflow-hidden lg:overflow-visible;\r\n' +
+    '  }\r\n' +
+    '\r\n' +
+    '  .tech-title {\r\n' +
+    '    @apply pt-[clamp(1.5rem,4vw,5rem)] px-[clamp(1.5rem,8vw,10rem)] mb-[clamp(1.5rem,4vw,3.5rem)];\r\n' +
+    '  }\r\n' +
+    '\r\n' +
+    '  .tech-landscape {\r\n' +
+    '    @apply w-full h-[clamp(10.625rem,24vw,19.375rem)] object-cover shrink-0 block lg:hidden;\r\n' +
+    '  }\r\n' +
+    '\r\n' +
+    '  .tech-grid {\r\n' +
+    '    @apply flex-1 flex flex-col lg:flex-row items-center lg:justify-between px-[clamp(1.5rem,5vw,5rem)] lg:pr-0 lg:pl-[clamp(3rem,8vw,10.25rem)] py-[clamp(2rem,5vw,5rem)] gap-8 lg:gap-[clamp(2rem,5vw,5rem)];\r\n' +
+    '  }\r\n' +
+    '\r\n' +
+    '  .tech-left {\r\n' +
+    '    @apply flex flex-col lg:flex-row items-center gap-[2.5rem] lg:gap-[5rem] text-center lg:text-left flex-1;\r\n' +
+    '  }\r\n' +
+    '\r\n' +
+    '  .tech-portrait {\r\n' +
+    '    @apply hidden lg:block shrink-0 self-stretch w-[clamp(20rem,35vw,32.25rem)];\r\n' +
+    '  }\r\n' +
+    '\r\n' +
+    '  .tech-portrait img {\r\n' +
+    '    @apply w-full h-full object-cover;\r\n' +
+    '  }\r\n' +
+    '\r\n' +
+    '  .tech-label {\r\n' +
+    '    @apply font-barlow-condensed text-[0.875rem] tracking-[2.35px] uppercase text-accent mb-4;\r\n' +
+    '  }\r\n' +
+    '\r\n' +
+    '  .tech-name {\r\n' +
+    '    @apply font-bellefair text-[clamp(1.5rem,3.5vw,3.5rem)] uppercase text-light leading-[1.1] mb-4;\r\n' +
+    '  }\r\n' +
+    '\r\n' +
+    '  .tech-desc {\r\n' +
+    '    @apply body-text max-w-[27.75rem];\r\n' +
+    '  }\r\n' +
+    '\r\n' +
+    '  .dot-nav {\r\n' +
+    '    @apply flex justify-center lg:justify-start gap-4 lg:gap-6 items-center;\r\n' +
+    '  }\r\n' +
+    '\r\n' +
+    '  .dot-btn {\r\n' +
+    '    @apply block w-[15px] h-[15px] rounded-full bg-light/[0.17] cursor-pointer transition-colors duration-300 shrink-0;\r\n' +
+    '  }\r\n' +
+    '\r\n' +
+    '  .dot-btn:hover {\r\n' +
+    '    @apply bg-light/50;\r\n' +
+    '  }\r\n' +
+    '\r\n' +
+    '  .dot-btn.active {\r\n' +
+    '    @apply bg-light;\r\n' +
+    '  }\r\n' +
+    '\r\n' +
+    '  /* Technology Number Buttons */\r\n' +
+    '  .num-nav {\r\n' +
+    '    @apply flex flex-row lg:flex-col gap-4 lg:gap-8;\r\n' +
+    '  }\r\n' +
+    '\r\n' +
+    '  .num-btn {\r\n' +
+    '    @apply inline-flex items-center justify-center font-bellefair text-[clamp(1rem,1.75vw,2rem)] uppercase text-light rounded-full border border-light/25 cursor-pointer no-underline shrink-0 w-[clamp(2.5rem,4.5vw,5rem)] h-[clamp(2.5rem,4.5vw,5rem)] transition-colors duration-300;\r\n' +
+    '  }\r\n' +
+    '\r\n' +
+    '  .num-btn:hover {\r\n' +
+    '    @apply border-light;\r\n' +
+    '  }\r\n' +
+    '\r\n' +
+    '  .num-btn.active {\r\n' +
+    '    @apply bg-light text-dark border-light;\r\n' +
+    '  }\r\n' +
+    '\r\n' +
+    '  /* Layout wrappers */\r\n' +
+    '  .page-main {\r\n' +
+    '    @apply flex-1 grid items-end px-[clamp(1.5rem,8vw,10rem)] pb-[clamp(3rem,8vw,8rem)] pt-[clamp(2rem,4vw,4rem)];\r\n' +
+    '  }\r\n' +
+    '\r\n' +
+    '  .hero-grid {\r\n' +
+    '    @apply grid grid-cols-1 lg:grid-cols-2 lg:items-end justify-items-center lg:justify-items-start gap-[clamp(5rem,10vw,12rem)] w-full;\r\n' +
+    '  }\r\n' +
+    '\r\n' +
+    '  .hero-text {\r\n' +
+    '    @apply text-center lg:text-left max-w-[444px] flex flex-col gap-6;\r\n' +
+    '  }\r\n' +
+    '\r\n' +
+    '  .hero-subtitle {\r\n' +
+    '    @apply heading-5 mb-0;\r\n' +
+    '  }\r\n' +
+    '\r\n' +
+    '  .hero-title {\r\n' +
+    '    @apply heading-1 mb-0;\r\n' +
+    '  }\r\n' +
+    '\r\n' +
+    '  /* Destination pages */\r\n' +
+    '  .dest-main {\r\n' +
+    '    @apply flex flex-col flex-1 px-[clamp(1.5rem,6vw,5rem)] pb-[clamp(2rem,6vw,5rem)];\r\n' +
+    '  }\r\n' +
+    '\r\n' +
+    '  .dest-title {\r\n' +
+    '    @apply pt-[clamp(1.5rem,4vw,5rem)] pb-[clamp(2rem,5vw,4rem)];\r\n' +
+    '  }\r\n' +
+    '\r\n' +
+    '  .dest-content {\r\n' +
+    '    @apply flex flex-col lg:flex-row items-center xl:justify-between gap-[2rem] lg:gap-[5rem] flex-1;\r\n' +
+    '  }\r\n' +
+    '\r\n' +
+    '  .planet-img {\r\n' +
+    '    @apply w-[clamp(10.625rem,28vw,27.8125rem)] h-[clamp(10.625rem,28vw,27.8125rem)] object-contain shrink-0 animate-[spin_60s_linear_infinite];\r\n' +
+    '  }\r\n' +
+    '\r\n' +
+    '  .dest-info {\r\n' +
+    '    @apply w-full max-w-[32rem] text-center xl:text-left flex flex-col;\r\n' +
+    '  }\r\n' +
+    '\r\n' +
+    '  .dest-tabs-container {\r\n' +
+    '    @apply flex items-center justify-center xl:justify-start gap-8 list-none mb-8;\r\n' +
+    '  }\r\n' +
+    '\r\n' +
+    '  .dest-name {\r\n' +
+    '    @apply font-bellefair text-[clamp(3.5rem,10vw,6.25rem)] uppercase text-light leading-[1.15] mb-3;\r\n' +
+    '  }\r\n' +
+    '\r\n' +
+    '  .dest-desc {\r\n' +
+    '    @apply body-text pb-7;\r\n' +
+    '  }\r\n' +
+    '}\r\n' +
+    '\r\n',
+  line: 127,
+  column: 5,
+  endLine: 127,
+  endColumn: 288,
+  input: {
+    column: 5,
+    endColumn: 288,
+    endLine: 127,
+    endOffset: 3654,
+    line: 127,
+    offset: 3371,
+    source: "@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;700&family=Barlow:wght@400;700&family=Bellefair&display=swap');\r\n" +
+      '\r\n' +
+      '@tailwind base;\r\n' +
+      '@tailwind components;\r\n' +
+      '@tailwind utilities;\r\n' +
+      '\r\n' +
+      '@layer base {\r\n' +
+      '  *, *::before, *::after {\r\n' +
+      '    box-sizing: border-box;\r\n' +
+      '    margin: 0;\r\n' +
+      '    padding: 0;\r\n' +
+      '  }\r\n' +
+      '\r\n' +
+      '  body {\r\n' +
+      '    @apply bg-dark bg-cover bg-bottom bg-no-repeat min-h-screen flex flex-col text-accent font-barlow overflow-x-hidden;\r\n' +
+      '  }\r\n' +
+      '}\r\n' +
+      '\r\n' +
+      '@layer components {\r\n' +
+      '  /* Typography Utility Components (from design system) */\r\n' +
+      '  .heading-1 {\r\n' +
+      '    @apply font-bellefair uppercase text-light leading-none text-[clamp(5rem,14vw,9.375rem)];\r\n' +
+      '  }\r\n' +
+      '  .heading-2 {\r\n' +
+      '    @apply font-bellefair text-light uppercase text-[clamp(3.5rem,8vw,6.25rem)];\r\n' +
+      '  }\r\n' +
+      '  .heading-3 {\r\n' +
+      '    @apply font-bellefair text-light uppercase text-[3.5rem];\r\n' +
+      '  }\r\n' +
+      '  .heading-4 {\r\n' +
+      '    @apply font-bellefair text-light uppercase text-[2rem];\r\n' +
+      '  }\r\n' +
+      '  .heading-5 {\r\n' +
+      '    @apply font-barlow-condensed text-accent uppercase tracking-[4.72px] text-[clamp(1rem,2.2vw,1.75rem)];\r\n' +
+      '  }\r\n' +
+      '  .subheading-1 {\r\n' +
+      '    @apply font-bellefair text-light uppercase text-[1.75rem];\r\n' +
+      '  }\r\n' +
+      '  .subheading-2 {\r\n' +
+      '    @apply font-barlow-condensed text-accent uppercase tracking-[2.35px] text-[0.875rem];\r\n' +
+      '  }\r\n' +
+      '  .nav-text {\r\n' +
+      '    @apply font-barlow-condensed text-light uppercase tracking-[2.7px] text-[1rem];\r\n' +
+      '  }\r\n' +
+      '  .body-text {\r\n' +
+      '    @apply font-barlow text-accent text-[clamp(0.9375rem,1.5vw,1.125rem)] leading-[1.78];\r\n' +
+      '  }\r\n' +
+      '\r\n' +
+      '  /* Header */\r\n' +
+      '  .primary-header {\r\n' +
+      '    @apply flex items-center px-[clamp(1.5rem,6vw,3.5rem)];\r\n' +
+      '  }\r\n' +
+      '\r\n' +
+      '  .logo-link img {\r\n' +
+      '    @apply w-12 h-12 block shrink-0;\r\n' +
+      '  }\r\n' +
+      '\r\n' +
+      '  .header-rule {\r\n' +
+      '    @apply hidden lg:block h-px bg-light/25 flex-1 relative z-10 -mr-8;\r\n' +
+      '  }\r\n' +
+      '\r\n' +
+      '  /* Primary Navigation */\r\n' +
+      '  .primary-nav {\r\n' +
+      '    @apply hidden md:flex items-stretch gap-[clamp(2rem,5vw,3.25rem)] px-[clamp(3rem,8vw,10.5rem)] bg-light/[0.04] backdrop-blur-[40px];\r\n' +
+      '  }\r\n' +
+      '\r\n' +
+      '  .primary-nav a {\r\n' +
+      '    @apply nav-text flex items-center gap-2 py-9 border-b-[3px] border-transparent transition-colors duration-300 whitespace-nowrap;\r\n' +
+      '  }\r\n' +
+      '\r\n' +
+      '  .primary-nav a span {\r\n' +
+      '    @apply font-bold;\r\n' +
+      '  }\r\n' +
+      '\r\n' +
+      '  .primary-nav a:hover {\r\n' +
+      '    @apply border-light/50;\r\n' +
+      '  }\r\n' +
+      '\r\n' +
+      '  .primary-nav a.active {\r\n' +
+      '    @apply border-light;\r\n' +
+      '  }\r\n' +
+      '\r\n' +
+      '  /* Mobile Nav */\r\n' +
+      '  .mobile-toggle {\r\n' +
+      '    @apply md:hidden block ml-auto bg-transparent border-0 cursor-pointer p-4 transition-opacity duration-300 hover:opacity-70;\r\n' +
+      '  }\r\n' +
+      '\r\n' +
+      '  .mobile-drawer {\r\n' +
+      '    @apply fixed inset-y-0 right-0 w-64 z-50 bg-light/[0.04] backdrop-blur-[40px] flex-col pt-28 pl-8 gap-8 hidden;\r\n' +
+      '  }\r\n' +
+      '\r\n' +
+      '  .mobile-drawer.open {\r\n' +
+      '    @apply flex;\r\n' +
+      '  }\r\n' +
+      '\r\n' +
+      '  .mobile-drawer-close {\r\n' +
+      '    @apply absolute top-8 right-8 bg-transparent border-0 cursor-pointer p-2 transition-opacity duration-300 hover:opacity-70;\r\n' +
+      '  }\r\n' +
+      '\r\n' +
+      '  .mobile-drawer a {\r\n' +
+      '    @apply nav-text flex items-center gap-3 pr-6 py-1 border-r-[3px] border-transparent transition-colors duration-300;\r\n' +
+      '  }\r\n' +
+      '\r\n' +
+      '  .mobile-drawer a span {\r\n' +
+      '    @apply font-bold;\r\n' +
+      '  }\r\n' +
+      '\r\n' +
+      '  .mobile-drawer a:hover {\r\n' +
+      '    @apply border-light/50;\r\n' +
+      '  }\r\n' +
+      '\r\n' +
+      '  .mobile-drawer a.active {\r\n' +
+      '    @apply border-light;\r\n' +
+      '  }\r\n' +
+      '\r\n' +
+      '  /* Section Title */\r\n' +
+      '  .section-title {\r\n' +
+      '    @apply heading-5 flex items-center gap-5;\r\n' +
+      '  }\r\n' +
+      '\r\n' +
+      '  .section-title .n {\r\n' +
+      '    @apply font-bold text-light/25 tracking-[4.72px];\r\n' +
+      '  }\r\n' +
+      '\r\n' +
+      '  /* Explore Button */\r\n' +
+      '  .btn-explore {\r\n' +
+      '    @apply inline-flex items-center justify-center bg-light text-dark font-bellefair text-[clamp(1.25rem,2vw,2rem)] tracking-[0.15em] uppercase no-underline rounded-full w-[clamp(9rem,19vw,17.125rem)] h-[clamp(9rem,19vw,17.125rem)] cursor-pointer transition-shadow duration-400 shrink-0;\r\n' +
+      '  }\r\n' +
+      '\r\n' +
+      '  .btn-explore:hover {\r\n' +
+      '    @apply shadow-[0_0_0_clamp(1.5rem,5vw,5.5rem)_rgba(255,255,255,0.1)];\r\n' +
+      '  }\r\n' +
+      '\r\n' +
+      '  /* Destination Tabs */\r\n' +
+      '  .tabs {\r\n' +
+      '    @apply flex items-center gap-8 list-none;\r\n' +
+      '  }\r\n' +
+      '\r\n' +
+      '  .tab {\r\n' +
+      '    @apply font-barlow-condensed text-[clamp(0.75rem,1.5vw,1rem)] tracking-[2.7px] uppercase text-accent no-underline pb-3 border-b-[3px] border-transparent transition-colors duration-300 cursor-pointer;\r\n' +
+      '  }\r\n' +
+      '\r\n' +
+      '  .tab:hover {\r\n' +
+      '    @apply text-light border-light/50;\r\n' +
+      '  }\r\n' +
+      '\r\n' +
+      '  .tab.active {\r\n' +
+      '    @apply text-light border-light;\r\n' +
+      '  }\r\n' +
+      '\r\n' +
+      '  /* Destination Stats */\r\n' +
+      '  .stat-row {\r\n' +
+      '    @apply flex flex-wrap gap-10 pt-7 mt-7 border-t border-light/25;\r\n' +
+      '  }\r\n' +
+      '\r\n' +
+      '  .stat-item {\r\n' +
+      '    @apply flex flex-col gap-3;\r\n' +
+      '  }\r\n' +
+      '\r\n' +
+      '  .stat-label {\r\n' +
+      '    @apply subheading-2 mb-0;\r\n' +
+      '  }\r\n' +
+      '\r\n' +
+      '  .stat-value {\r\n' +
+      '    @apply subheading-1 text-light;\r\n' +
+      '  }\r\n' +
+      '\r\n' +
+      '  /* Crew Components */\r\n' +
+      '  .crew-main {\r\n' +
+      '    @apply flex-1 flex flex-col overflow-hidden;\r\n' +
+      '  }\r\n' +
+      '\r\n' +
+      '  .crew-title {\r\n' +
+      '    @apply pt-[clamp(1.5rem,4vw,5rem)] px-[clamp(1.5rem,8vw,10rem)] mb-0 lg:mb-[min(1rem,1vh)];\r\n' +
+      '  }\r\n' +
+      '\r\n' +
+      '  .crew-grid {\r\n' +
+      '    @apply flex-1 flex flex-col-reverse lg:flex-row items-center lg:items-end;\r\n' +
+      '  }\r\n' +
+      '\r\n' +
+      '  .crew-text {\r\n' +
+      '    @apply text-center lg:text-left w-full lg:max-w-[55%] px-[clamp(1.5rem,8vw,10rem)] pb-[clamp(2rem,5vw,7.5rem)] lg:shrink-0;\r\n' +
+      '  }\r\n' +
+      '\r\n' +
+      '  .crew-photo {\r\n' +
+      '    @apply w-full flex items-end justify-center lg:justify-end border-b border-light/10 lg:border-none h-[clamp(13rem,35vw,44.5rem)] lg:h-auto lg:min-h-0 lg:flex-1 lg:self-stretch;\r\n' +
+      '  }\r\n' +
+      '\r\n' +
+      '  .crew-img {\r\n' +
+      '    @apply h-full object-contain object-bottom max-h-[712px] lg:max-h-none;\r\n' +
+      '  }\r\n' +
+      '\r\n' +
+      '  .crew-role {\r\n' +
+      '    @apply font-bellefair text-[clamp(1rem,2.5vw,2rem)] uppercase text-light/50 mb-2;\r\n' +
+      '  }\r\n' +
+      '\r\n' +
+      '  .crew-name {\r\n' +
+      '    @apply font-bellefair text-[clamp(1.5rem,4vw,3.5rem)] uppercase text-light leading-[1.1] mb-4;\r\n' +
+      '  }\r\n' +
+      '\r\n' +
+      '  .crew-bio {\r\n' +
+      '    @apply body-text max-w-[27.75rem] mx-auto lg:mx-0 mb-[clamp(2rem,4vw,6rem)];\r\n' +
+      '  }\r\n' +
+      '\r\n' +
+      '  /* Technology Components */\r\n' +
+      '  .tech-main {\r\n' +
+      '    @apply flex-1 flex flex-col overflow-hidden lg:overflow-visible;\r\n' +
+      '  }\r\n' +
+      '\r\n' +
+      '  .tech-title {\r\n' +
+      '    @apply pt-[clamp(1.5rem,4vw,5rem)] px-[clamp(1.5rem,8vw,10rem)] mb-[clamp(1.5rem,4vw,3.5rem)];\r\n' +
+      '  }\r\n' +
+      '\r\n' +
+      '  .tech-landscape {\r\n' +
+      '    @apply w-full h-[clamp(10.625rem,24vw,19.375rem)] object-cover shrink-0 block lg:hidden;\r\n' +
+      '  }\r\n' +
+      '\r\n' +
+      '  .tech-grid {\r\n' +
+      '    @apply flex-1 flex flex-col lg:flex-row items-center lg:justify-between px-[clamp(1.5rem,5vw,5rem)] lg:pr-0 lg:pl-[clamp(3rem,8vw,10.25rem)] py-[clamp(2rem,5vw,5rem)] gap-8 lg:gap-[clamp(2rem,5vw,5rem)];\r\n' +
+      '  }\r\n' +
+      '\r\n' +
+      '  .tech-left {\r\n' +
+      '    @apply flex flex-col lg:flex-row items-center gap-[2.5rem] lg:gap-[5rem] text-center lg:text-left flex-1;\r\n' +
+      '  }\r\n' +
+      '\r\n' +
+      '  .tech-portrait {\r\n' +
+      '    @apply hidden lg:block shrink-0 self-stretch w-[clamp(20rem,35vw,32.25rem)];\r\n' +
+      '  }\r\n' +
+      '\r\n' +
+      '  .tech-portrait img {\r\n' +
+      '    @apply w-full h-full object-cover;\r\n' +
+      '  }\r\n' +
+      '\r\n' +
+      '  .tech-label {\r\n' +
+      '    @apply font-barlow-condensed text-[0.875rem] tracking-[2.35px] uppercase text-accent mb-4;\r\n' +
+      '  }\r\n' +
+      '\r\n' +
+      '  .tech-name {\r\n' +
+      '    @apply font-bellefair text-[clamp(1.5rem,3.5vw,3.5rem)] uppercase text-light leading-[1.1] mb-4;\r\n' +
+      '  }\r\n' +
+      '\r\n' +
+      '  .tech-desc {\r\n' +
+      '    @apply body-text max-w-[27.75rem];\r\n' +
+      '  }\r\n' +
+      '\r\n' +
+      '  .dot-nav {\r\n' +
+      '    @apply flex justify-center lg:justify-start gap-4 lg:gap-6 items-center;\r\n' +
+      '  }\r\n' +
+      '\r\n' +
+      '  .dot-btn {\r\n' +
+      '    @apply block w-[15px] h-[15px] rounded-full bg-light/[0.17] cursor-pointer transition-colors duration-300 shrink-0;\r\n' +
+      '  }\r\n' +
+      '\r\n' +
+      '  .dot-btn:hover {\r\n' +
+      '    @apply bg-light/50;\r\n' +
+      '  }\r\n' +
+      '\r\n' +
+      '  .dot-btn.active {\r\n' +
+      '    @apply bg-light;\r\n' +
+      '  }\r\n' +
+      '\r\n' +
+      '  /* Technology Number Buttons */\r\n' +
+      '  .num-nav {\r\n' +
+      '    @apply flex flex-row lg:flex-col gap-4 lg:gap-8;\r\n' +
+      '  }\r\n' +
+      '\r\n' +
+      '  .num-btn {\r\n' +
+      '    @apply inline-flex items-center justify-center font-bellefair text-[clamp(1rem,1.75vw,2rem)] uppercase text-light rounded-full border border-light/25 cursor-pointer no-underline shrink-0 w-[clamp(2.5rem,4.5vw,5rem)] h-[clamp(2.5rem,4.5vw,5rem)] transition-colors duration-300;\r\n' +
+      '  }\r\n' +
+      '\r\n' +
+      '  .num-btn:hover {\r\n' +
+      '    @apply border-light;\r\n' +
+      '  }\r\n' +
+      '\r\n' +
+      '  .num-btn.active {\r\n' +
+      '    @apply bg-light text-dark border-light;\r\n' +
+      '  }\r\n' +
+      '\r\n' +
+      '  /* Layout wrappers */\r\n' +
+      '  .page-main {\r\n' +
+      '    @apply flex-1 grid items-end px-[clamp(1.5rem,8vw,10rem)] pb-[clamp(3rem,8vw,8rem)] pt-[clamp(2rem,4vw,4rem)];\r\n' +
+      '  }\r\n' +
+      '\r\n' +
+      '  .hero-grid {\r\n' +
+      '    @apply grid grid-cols-1 lg:grid-cols-2 lg:items-end justify-items-center lg:justify-items-start gap-[clamp(5rem,10vw,12rem)] w-full;\r\n' +
+      '  }\r\n' +
+      '\r\n' +
+      '  .hero-text {\r\n' +
+      '    @apply text-center lg:text-left max-w-[444px] flex flex-col gap-6;\r\n' +
+      '  }\r\n' +
+      '\r\n' +
+      '  .hero-subtitle {\r\n' +
+      '    @apply heading-5 mb-0;\r\n' +
+      '  }\r\n' +
+      '\r\n' +
+      '  .hero-title {\r\n' +
+      '    @apply heading-1 mb-0;\r\n' +
+      '  }\r\n' +
+      '\r\n' +
+      '  /* Destination pages */\r\n' +
+      '  .dest-main {\r\n' +
+      '    @apply flex flex-col flex-1 px-[clamp(1.5rem,6vw,5rem)] pb-[clamp(2rem,6vw,5rem)];\r\n' +
+      '  }\r\n' +
+      '\r\n' +
+      '  .dest-title {\r\n' +
+      '    @apply pt-[clamp(1.5rem,4vw,5rem)] pb-[clamp(2rem,5vw,4rem)];\r\n' +
+      '  }\r\n' +
+      '\r\n' +
+      '  .dest-content {\r\n' +
+      '    @apply flex flex-col lg:flex-row items-center xl:justify-between gap-[2rem] lg:gap-[5rem] flex-1;\r\n' +
+      '  }\r\n' +
+      '\r\n' +
+      '  .planet-img {\r\n' +
+      '    @apply w-[clamp(10.625rem,28vw,27.8125rem)] h-[clamp(10.625rem,28vw,27.8125rem)] object-contain shrink-0 animate-[spin_60s_linear_infinite];\r\n' +
+      '  }\r\n' +
+      '\r\n' +
+      '  .dest-info {\r\n' +
+      '    @apply w-full max-w-[32rem] text-center xl:text-left flex flex-col;\r\n' +
+      '  }\r\n' +
+      '\r\n' +
+      '  .dest-tabs-container {\r\n' +
+      '    @apply flex items-center justify-center xl:justify-start gap-8 list-none mb-8;\r\n' +
+      '  }\r\n' +
+      '\r\n' +
+      '  .dest-name {\r\n' +
+      '    @apply font-bellefair text-[clamp(3.5rem,10vw,6.25rem)] uppercase text-light leading-[1.15] mb-3;\r\n' +
+      '  }\r\n' +
+      '\r\n' +
+      '  .dest-desc {\r\n' +
+      '    @apply body-text pb-7;\r\n' +
+      '  }\r\n' +
+      '}\r\n' +
+      '\r\n',
+    url: 'file:///C:/Users/User/Desktop/Frontend-Mentor-Challenge/space-tourism-website-main/starter-code/src/input.css',
+    file: 'C:\\Users\\User\\Desktop\\Frontend-Mentor-Challenge\\space-tourism-website-main\\starter-code\\src\\input.css'
+  },
+  plugin: 'tailwindcss'
+}
